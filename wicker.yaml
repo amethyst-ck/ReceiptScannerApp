@@ -2,14 +2,14 @@
 # Deploy with: wicker deploy . -i rsdev -n localhost
 apiVersion: wicker-app/v1
 name: receipt-scanner
-version: 1.0.5
+version: 1.1.0
 description: OCR-driven receipt entry as a Canasta-based wiki application
 author: Cindy Cicalese
 homepage: https://github.com/amethyst-ck/ReceiptScannerApp
 license: GPL-2.0-or-later
 
 requires:
-  canasta: ">=3.5"
+  canasta: ">=5.0"
 
 # The wikis in this instance (required). The first entry is the primary wiki:
 # its id names the instance. siteName is the display name ($wgSitename);
@@ -32,7 +32,7 @@ extensions:
   - name: TitleIcon
   - name: ReceiptScanner
     git: https://github.com/amethyst-ck/ReceiptScanner
-    ref: v1.0.2
+    ref: v1.1.0
 
 # Derived web image — raises PHP max_file_uploads (the one upload limit
 # Canasta has no .env knob for) so bulk uploads aren't capped at 20.
